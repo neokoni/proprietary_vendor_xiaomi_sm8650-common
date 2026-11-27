@@ -1356,6 +1356,8 @@ PRODUCT_PACKAGES += \
     com.qualcomm.qti.gpudrivers.pineapple.api34 \
     SoterService \
     uimgbaservice \
+    HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
+    HotwordEnrollmentYGoogleHEXAGON_WIDEBAND \
     QtiTelephonyService \
     QtiTelephony \
     ims \

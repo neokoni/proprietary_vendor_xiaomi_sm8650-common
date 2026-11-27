@@ -826,10 +826,7 @@ PRODUCT_PACKAGES += \
     libqcodec2_hooks \
     libqcodec2_imgtxrfilter \
     libqcodec2_mockfilter \
-    libqcodec2_mocklutfilter \
     libqcodec2_platform \
-    libqcodec2_psfilter \
-    libqcodec2_srfilter \
     libqcodec2_streaminteg_filter \
     libqcodec2_utils \
     libqcodec2_v4l2codec \

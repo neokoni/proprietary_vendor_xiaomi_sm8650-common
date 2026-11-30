@@ -1272,6 +1272,7 @@ PRODUCT_PACKAGES += \
     TrustZoneAccessService \
     com.qualcomm.qti.gpudrivers.pineapple.api34 \
     SoterService \
+    XiaomiIFAAService \
     uimgbaservice \
     HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
     HotwordEnrollmentYGoogleHEXAGON_WIDEBAND \

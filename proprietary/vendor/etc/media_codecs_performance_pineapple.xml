@@ -79,6 +79,13 @@
             <Limit name="measured-frame-rate-1920x1080" range="310-682" />
             <Limit name="measured-frame-rate-3840x2160" range="67-240" />
         </MediaCodec>
+         <MediaCodec name="c2.qti.dv.decoder" type="video/dolby-vision" update="true">
+            <Limit name="measured-frame-rate-352x288" range="465-1900" />
+            <Limit name="measured-frame-rate-720x480" range="370-1550" />
+            <Limit name="measured-frame-rate-1280x720" range="270-2600" />
+            <Limit name="measured-frame-rate-1920x1080" range="260-1200" />
+            <Limit name="measured-frame-rate-3840x2160" range="67-505" />
+        </MediaCodec>
 
         <!-- C2 SW codecs -->
         <MediaCodec name="c2.android.avc.decoder" type="video/avc" update="true">
@@ -123,6 +130,7 @@
             <Limit name="measured-frame-rate-640x360" range="371-817" />
             <Limit name="measured-frame-rate-720x480" range="305-671" />
             <Limit name="measured-frame-rate-1280x720" range="164-361" />
+            <Limit name="measured-frame-rate-1920x1080" range="205-338" />
         </MediaCodec>
         <MediaCodec name="c2.android.h263.decoder" type="video/3gpp" update="true">
             <!-- measured 98%:151-1143 med:437/432 FLAKY(111 - 972 < mx=1146.8) variance:2.8 -->

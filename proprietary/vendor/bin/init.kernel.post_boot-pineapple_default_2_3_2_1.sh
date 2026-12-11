@@ -175,7 +175,7 @@ if [ -d /proc/sys/walt ]; then
 	echo "walt" > /sys/devices/system/cpu/cpufreq/policy7/scaling_governor
 
 	echo 0 > /sys/devices/system/cpu/cpufreq/policy0/walt/down_rate_limit_us
-	echo 0 > /sys/devices/system/cpu/cpufreq/policy0/walt/up_rate_limit_us
+	echo 500 > /sys/devices/system/cpu/cpufreq/policy0/walt/up_rate_limit_us
 	echo 0 > /sys/devices/system/cpu/cpufreq/policy2/walt/down_rate_limit_us
 	echo 0 > /sys/devices/system/cpu/cpufreq/policy2/walt/up_rate_limit_us
 	echo 0 > /sys/devices/system/cpu/cpufreq/policy5/walt/down_rate_limit_us
@@ -218,10 +218,10 @@ if [ $rev == "1.0" ] || [ $rev == "1.1" ]; then
 	echo 576000 > /sys/devices/system/cpu/cpufreq/policy5/scaling_min_freq
 	echo 729600 > /sys/devices/system/cpu/cpufreq/policy7/scaling_min_freq
 else
-	echo 556800 > /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq
-	echo 614400 > /sys/devices/system/cpu/cpufreq/policy2/scaling_min_freq
+	echo 0 > /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq
+	echo 0 > /sys/devices/system/cpu/cpufreq/policy2/scaling_min_freq
 	echo 499200 > /sys/devices/system/cpu/cpufreq/policy5/scaling_min_freq
-	echo 672000 > /sys/devices/system/cpu/cpufreq/policy7/scaling_min_freq
+	echo 0 > /sys/devices/system/cpu/cpufreq/policy7/scaling_min_freq
 fi
 
 # Reset the RT boost, which is 1024 (max) by default.
@@ -345,7 +345,7 @@ enable_thp()
 {
 	# Enable THP
 	ProductName=`getprop ro.product.name`
-	if [ "$ProductName" == "zorn" ] || [ "$ProductName" == "shennong" ] || [ "$ProductName" == "houji" ]; then
+	if [ "$ProductName" == "zorn" ] || [ "$ProductName" == "shennong" ] || [ "$ProductName" == "houji" ] || [ "$ProductName" == "goku" ] || [ "$ProductName" == "manet" ] || [ "$ProductName" == "ruyi" ]; then
 		echo never > /sys/kernel/mm/transparent_hugepage/enabled
 	else
 		echo always > /sys/kernel/mm/transparent_hugepage/enabled

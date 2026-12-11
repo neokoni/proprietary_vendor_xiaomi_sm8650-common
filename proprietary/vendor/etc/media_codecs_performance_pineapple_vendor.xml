@@ -136,6 +136,7 @@
             <Limit name="measured-frame-rate-640x360" range="371-817" />
             <Limit name="measured-frame-rate-720x480" range="305-671" />
             <Limit name="measured-frame-rate-1280x720" range="164-361" />
+            <Limit name="measured-frame-rate-1920x1080" range="205-338" />
         </MediaCodec>
         <MediaCodec name="c2.android.h263.decoder" type="video/3gpp" update="true">
             <!-- measured 98%:151-1143 med:437/432 FLAKY(111 - 972 < mx=1146.8) variance:2.8 -->
@@ -192,9 +193,9 @@
             <!-- measured 90%:42-420 med:146/160 FLAKY(mn=39.0 < 42 - 368 < mx=569.5) RG.VARIANCE:2.2 -->
             <Limit name="measured-frame-rate-320x240" range="138-304" /> <!-- SHOULDN'T HAVE TWEAKED N=266 v90%=3.2 -->
             <!-- measured 98%:29-166 med:66/63 FLAKY(24 - 166 < mx=166.5) variance:2.4 -->
-            <Limit name="measured-frame-rate-720x480" range="121-157" /> <!-- N=262 -->
+            <Limit name="measured-frame-rate-720x480" range="121-240" /> <!-- N=262 -->
             <!-- measured 98%:11-68 med:30/30 FLAKY(mn=10.5 < 11 - 68 < mx=82.1) variance:2.5 -->
-            <Limit name="measured-frame-rate-1280x720" range="49-108" /> <!-- TWEAKED N=236 -->
+            <Limit name="measured-frame-rate-1280x720" range="60-135" /> <!-- TWEAKED N=236 -->
             <!-- measured 98%:10-38 med:18/18 FLAKY(mn=5.2 < 9 - 38 < mx=38.8) -->
             <Limit name="measured-frame-rate-1920x1080" range="40-88" /> <!-- N=288 v98%=2.0 -->
         </MediaCodec>

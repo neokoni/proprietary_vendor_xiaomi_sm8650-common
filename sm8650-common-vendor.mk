@@ -533,7 +533,6 @@ PRODUCT_PACKAGES += \
     libTrustedUIAIDL \
     libVoiceSdk \
     libWlanServiceJni \
-    lib_bt_lhdc \
     lib_misound_asc \
     libadm \
     libadreno_app_profiles \
